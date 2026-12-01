@@ -1,0 +1,180 @@
+model_id,panel,sample,require,outcome,exposure,knots,speed,controls,fixed_effect,keep_terms,display_scale
+comp/e2/dm/any_pause/c4,steady_sessions,in_e2,,any_pause,day_max_c,dm_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/e2/dm/pause_share/c4,steady_sessions,in_e2,,pause_share,day_max_c,dm_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/e2/dm/slow15/c4,steady_sessions,in_e2,,slow15,day_max_c,dm_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/e2/dm/slow20/c4,steady_sessions,in_e2,,slow20,day_max_c,dm_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/e2/dm/speed_cv/c4,steady_sessions,in_e2,,speed_cv,day_max_c,dm_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/e2/st/any_pause/c1,steady_sessions,in_e2,,any_pause,temp_c,st_rcs3,,,none,D1 D2,1
+comp/e2/st/any_pause/c2,steady_sessions,in_e2,,any_pause,temp_c,st_rcs3,,season history,none,D1 D2,1
+comp/e2/st/any_pause/c3,steady_sessions,in_e2,,any_pause,temp_c,st_rcs3,,season history,runner,D1 D2,1
+comp/e2/st/any_pause/c4,steady_sessions,in_e2,,any_pause,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/e2/st/pause_share/c1,steady_sessions,in_e2,,pause_share,temp_c,st_rcs3,,,none,D1 D2,1
+comp/e2/st/pause_share/c2,steady_sessions,in_e2,,pause_share,temp_c,st_rcs3,,season history,none,D1 D2,1
+comp/e2/st/pause_share/c3,steady_sessions,in_e2,,pause_share,temp_c,st_rcs3,,season history,runner,D1 D2,1
+comp/e2/st/pause_share/c4,steady_sessions,in_e2,,pause_share,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/e2/st/slow15/c1,steady_sessions,in_e2,,slow15,temp_c,st_rcs3,,,none,D1 D2,1
+comp/e2/st/slow15/c2,steady_sessions,in_e2,,slow15,temp_c,st_rcs3,,season history,none,D1 D2,1
+comp/e2/st/slow15/c3,steady_sessions,in_e2,,slow15,temp_c,st_rcs3,,season history,runner,D1 D2,1
+comp/e2/st/slow15/c4,steady_sessions,in_e2,,slow15,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/e2/st/slow20/c1,steady_sessions,in_e2,,slow20,temp_c,st_rcs3,,,none,D1 D2,1
+comp/e2/st/slow20/c2,steady_sessions,in_e2,,slow20,temp_c,st_rcs3,,season history,none,D1 D2,1
+comp/e2/st/slow20/c3,steady_sessions,in_e2,,slow20,temp_c,st_rcs3,,season history,runner,D1 D2,1
+comp/e2/st/slow20/c4,steady_sessions,in_e2,,slow20,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/e2/st/speed_cv/c1,steady_sessions,in_e2,,speed_cv,temp_c,st_rcs3,,,none,D1 D2,1
+comp/e2/st/speed_cv/c2,steady_sessions,in_e2,,speed_cv,temp_c,st_rcs3,,season history,none,D1 D2,1
+comp/e2/st/speed_cv/c3,steady_sessions,in_e2,,speed_cv,temp_c,st_rcs3,,season history,runner,D1 D2,1
+comp/e2/st/speed_cv/c4,steady_sessions,in_e2,,speed_cv,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/steady/st/any_pause/c4,steady_sessions,,,any_pause,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/steady/st/pause_share/c4,steady_sessions,,,pause_share,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/steady/st/slow15/c4,steady_sessions,,,slow15,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/steady/st/slow20/c4,steady_sessions,,,slow20,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+comp/steady/st/speed_cv/c4,steady_sessions,,,speed_cv,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+gap/cohort/dm/gap/fixed_hour,cohort_sessions,,,temp_minus_day_max_c,day_max_c,dm_rcs3,,season i.weekday_local i.year_utc i.start_hour_local,runner,D1 D2,1
+gap/cohort/dm/gap/recorded,cohort_sessions,,,temp_minus_day_max_c,day_max_c,dm_rcs3,,season i.weekday_local i.year_utc,runner,D1 D2,1
+gap/cohort/dm/start_minutes/recorded,cohort_sessions,,,start_minutes_local,day_max_c,dm_rcs3,,season i.weekday_local i.year_utc,runner,D1 D2,1
+lag/s1_0/st/hrfix/c4,steady_sessions,in_s1_lag0,,hr_lag0,temp_c,st_rcs3,speed_lag0,season history i.year_utc,runner,D1 D2 speed_rcs1 speed_rcs2,1
+lag/s1_0/st/hrfree/c4,steady_sessions,in_s1_lag0,,hr_lag0,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_0/st/hrmean/c4,steady_sessions,in_s1_lag0,,hr_mean,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_0/st/vo2/c4,steady_sessions,in_s1_lag0,,vo2_lag0,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_30/st/hrfix/c4,steady_sessions,in_s1_lag30,,hr_lag30,temp_c,st_rcs3,speed_lag30,season history i.year_utc,runner,D1 D2 speed_rcs1 speed_rcs2,1
+lag/s1_30/st/hrfree/c4,steady_sessions,in_s1_lag30,,hr_lag30,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_30/st/hrmean/c4,steady_sessions,in_s1_lag30,,hr_mean,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_30/st/vo2/c4,steady_sessions,in_s1_lag30,,vo2_lag30,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_40/st/hrfix/c4,steady_sessions,in_s1_lag40,,hr_lag40,temp_c,st_rcs3,speed_lag40,season history i.year_utc,runner,D1 D2 speed_rcs1 speed_rcs2,1
+lag/s1_40/st/hrfree/c4,steady_sessions,in_s1_lag40,,hr_lag40,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_40/st/hrmean/c4,steady_sessions,in_s1_lag40,,hr_mean,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_40/st/vo2/c4,steady_sessions,in_s1_lag40,,vo2_lag40,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_50/st/hrfix/c4,steady_sessions,in_s1_lag50,,hr_lag50,temp_c,st_rcs3,speed_lag50,season history i.year_utc,runner,D1 D2 speed_rcs1 speed_rcs2,1
+lag/s1_50/st/hrfree/c4,steady_sessions,in_s1_lag50,,hr_lag50,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_50/st/hrmean/c4,steady_sessions,in_s1_lag50,,hr_mean,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_50/st/vo2/c4,steady_sessions,in_s1_lag50,,vo2_lag50,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_90/st/hrfix/c4,steady_sessions,in_s1_lag90,,hr_lag90,temp_c,st_rcs3,speed_lag90,season history i.year_utc,runner,D1 D2 speed_rcs1 speed_rcs2,1
+lag/s1_90/st/hrfree/c4,steady_sessions,in_s1_lag90,,hr_lag90,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_90/st/hrmean/c4,steady_sessions,in_s1_lag90,,hr_mean,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+lag/s1_90/st/vo2/c4,steady_sessions,in_s1_lag90,,vo2_lag90,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+main/e2/dm/hrfix/c2,steady_sessions,in_e2,,hr_steady,day_max_c,dm_rcs3,speed_steady,season history,none,D1 D2 speed_rcs1 speed_rcs2,1
+main/e2/dm/hrfix/c3,steady_sessions,in_e2,,hr_steady,day_max_c,dm_rcs3,speed_steady,season history,runner,D1 D2 speed_rcs1 speed_rcs2,1
+main/e2/dm/hrfix/c4,steady_sessions,in_e2,,hr_steady,day_max_c,dm_rcs3,speed_steady,season history i.year_utc,runner,D1 D2 speed_rcs1 speed_rcs2,1
+main/e2/dm/hrfree/c1,steady_sessions,in_e2,,hr_steady,day_max_c,dm_rcs3,,,none,D1 D2,1
+main/e2/dm/hrfree/c2,steady_sessions,in_e2,,hr_steady,day_max_c,dm_rcs3,,season history,none,D1 D2,1
+main/e2/dm/hrfree/c3,steady_sessions,in_e2,,hr_steady,day_max_c,dm_rcs3,,season history,runner,D1 D2,1
+main/e2/dm/hrfree/c4,steady_sessions,in_e2,,hr_steady,day_max_c,dm_rcs3,,season history i.year_utc,runner,D1 D2,1
+main/e2/dm/hrmean/c1,steady_sessions,in_e2,,hr_mean,day_max_c,dm_rcs3,,,none,D1 D2,1
+main/e2/dm/hrmean/c2,steady_sessions,in_e2,,hr_mean,day_max_c,dm_rcs3,,season history,none,D1 D2,1
+main/e2/dm/hrmean/c3,steady_sessions,in_e2,,hr_mean,day_max_c,dm_rcs3,,season history,runner,D1 D2,1
+main/e2/dm/hrmean/c4,steady_sessions,in_e2,,hr_mean,day_max_c,dm_rcs3,,season history i.year_utc,runner,D1 D2,1
+main/e2/dm/vo2/c1,steady_sessions,in_e2,,vo2,day_max_c,dm_rcs3,,,none,D1 D2,1
+main/e2/dm/vo2/c2,steady_sessions,in_e2,,vo2,day_max_c,dm_rcs3,,season history,none,D1 D2,1
+main/e2/dm/vo2/c3,steady_sessions,in_e2,,vo2,day_max_c,dm_rcs3,,season history,runner,D1 D2,1
+main/e2/dm/vo2/c4,steady_sessions,in_e2,,vo2,day_max_c,dm_rcs3,,season history i.year_utc,runner,D1 D2,1
+main/e2/st/hrfix/c2,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,speed_steady,season history,none,D1 D2 speed_rcs1 speed_rcs2,1
+main/e2/st/hrfix/c3,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,speed_steady,season history,runner,D1 D2 speed_rcs1 speed_rcs2,1
+main/e2/st/hrfix/c4,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,speed_steady,season history i.year_utc,runner,D1 D2 speed_rcs1 speed_rcs2,1
+main/e2/st/hrfree/c1,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,,,none,D1 D2,1
+main/e2/st/hrfree/c2,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,,season history,none,D1 D2,1
+main/e2/st/hrfree/c3,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,,season history,runner,D1 D2,1
+main/e2/st/hrfree/c4,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+main/e2/st/hrmean/c1,steady_sessions,in_e2,,hr_mean,temp_c,st_rcs3,,,none,D1 D2,1
+main/e2/st/hrmean/c2,steady_sessions,in_e2,,hr_mean,temp_c,st_rcs3,,season history,none,D1 D2,1
+main/e2/st/hrmean/c3,steady_sessions,in_e2,,hr_mean,temp_c,st_rcs3,,season history,runner,D1 D2,1
+main/e2/st/hrmean/c4,steady_sessions,in_e2,,hr_mean,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+main/e2/st/vo2/c1,steady_sessions,in_e2,,vo2,temp_c,st_rcs3,,,none,D1 D2,1
+main/e2/st/vo2/c2,steady_sessions,in_e2,,vo2,temp_c,st_rcs3,,season history,none,D1 D2,1
+main/e2/st/vo2/c3,steady_sessions,in_e2,,vo2,temp_c,st_rcs3,,season history,runner,D1 D2,1
+main/e2/st/vo2/c4,steady_sessions,in_e2,,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2 season_sin1 season_cos1 season_sin2 season_cos2,1
+main/steady/dm/hrfix/c2,steady_sessions,,,hr_steady,day_max_c,dm_rcs3,speed_steady,season history,none,D1 D2 speed_rcs1 speed_rcs2,1
+main/steady/dm/hrfix/c3,steady_sessions,,,hr_steady,day_max_c,dm_rcs3,speed_steady,season history,runner,D1 D2 speed_rcs1 speed_rcs2,1
+main/steady/dm/hrfix/c4,steady_sessions,,,hr_steady,day_max_c,dm_rcs3,speed_steady,season history i.year_utc,runner,D1 D2 speed_rcs1 speed_rcs2,1
+main/steady/dm/hrfree/c1,steady_sessions,,,hr_steady,day_max_c,dm_rcs3,,,none,D1 D2,1
+main/steady/dm/hrfree/c2,steady_sessions,,,hr_steady,day_max_c,dm_rcs3,,season history,none,D1 D2,1
+main/steady/dm/hrfree/c3,steady_sessions,,,hr_steady,day_max_c,dm_rcs3,,season history,runner,D1 D2,1
+main/steady/dm/hrfree/c4,steady_sessions,,,hr_steady,day_max_c,dm_rcs3,,season history i.year_utc,runner,D1 D2,1
+main/steady/dm/hrmean/c1,steady_sessions,,,hr_mean,day_max_c,dm_rcs3,,,none,D1 D2,1
+main/steady/dm/hrmean/c2,steady_sessions,,,hr_mean,day_max_c,dm_rcs3,,season history,none,D1 D2,1
+main/steady/dm/hrmean/c3,steady_sessions,,,hr_mean,day_max_c,dm_rcs3,,season history,runner,D1 D2,1
+main/steady/dm/hrmean/c4,steady_sessions,,,hr_mean,day_max_c,dm_rcs3,,season history i.year_utc,runner,D1 D2,1
+main/steady/st/hrfix/c2,steady_sessions,,,hr_steady,temp_c,st_rcs3,speed_steady,season history,none,D1 D2 speed_rcs1 speed_rcs2,1
+main/steady/st/hrfix/c3,steady_sessions,,,hr_steady,temp_c,st_rcs3,speed_steady,season history,runner,D1 D2 speed_rcs1 speed_rcs2,1
+main/steady/st/hrfix/c4,steady_sessions,,,hr_steady,temp_c,st_rcs3,speed_steady,season history i.year_utc,runner,D1 D2 speed_rcs1 speed_rcs2,1
+main/steady/st/hrfree/c1,steady_sessions,,,hr_steady,temp_c,st_rcs3,,,none,D1 D2,1
+main/steady/st/hrfree/c2,steady_sessions,,,hr_steady,temp_c,st_rcs3,,season history,none,D1 D2,1
+main/steady/st/hrfree/c3,steady_sessions,,,hr_steady,temp_c,st_rcs3,,season history,runner,D1 D2,1
+main/steady/st/hrfree/c4,steady_sessions,,,hr_steady,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+main/steady/st/hrmean/c1,steady_sessions,,,hr_mean,temp_c,st_rcs3,,,none,D1 D2,1
+main/steady/st/hrmean/c2,steady_sessions,,,hr_mean,temp_c,st_rcs3,,season history,none,D1 D2,1
+main/steady/st/hrmean/c3,steady_sessions,,,hr_mean,temp_c,st_rcs3,,season history,runner,D1 D2,1
+main/steady/st/hrmean/c4,steady_sessions,,,hr_mean,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+matched/index/dT/gap_hr_diff/pooled,matched_index_sessions,,,gap_hr_diff,dT,,,,runner,dT,1
+matched/index/dT/gap_vo2/pooled,matched_index_sessions,,,gap_vo2,dT,,,,runner,dT,1
+matched/index/dT/gap_vo2_pct/pooled,matched_index_sessions,,,gap_vo2_pct,dT,,,,runner,dT,1
+moment/c1/st/vo2/c4,steady_sessions,in_c1,,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+moment/c1/st/vo2_1030_noband/c4,steady_sessions,in_c1,,vo2_1030_noband,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+moment/c2/st/hrfix/c4,steady_sessions,in_c2,,hr_steady,temp_c,st_rcs3,speed_steady,season history i.year_utc,runner,D1 D2 speed_rcs1 speed_rcs2,1
+moment/c2/st/hrfix_1030/c4,steady_sessions,in_c2,,hr_1030,temp_c,st_rcs3,speed_1030,season history i.year_utc,runner,D1 D2 speed_rcs1 speed_rcs2,1
+moment/c2/st/hrfree/c4,steady_sessions,in_c2,,hr_steady,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+moment/c2/st/hrfree_1030/c4,steady_sessions,in_c2,,hr_1030,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+moment/c2/st/hrmean/c4,steady_sessions,in_c2,,hr_mean,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+moment/c2/st/vo2/c4,steady_sessions,in_c2,,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+moment/c2/st/vo2_1030/c4,steady_sessions,in_c2,,vo2_1030_band,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+moment/e2/st/elapsed_mean/c4,steady_sessions,in_e2,,elapsed_mean_min,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+moment/e2/st/hrfix/elapsed_linear,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,speed_steady,season history i.year_utc elapsed_mean_min,runner,D1 D2 speed_rcs1 speed_rcs2,1
+moment/e2/st/hrfix/elapsed_spline,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,speed_steady,season history i.year_utc elapsed_mean_min elapsed_rcs2,runner,D1 D2 speed_rcs1 speed_rcs2,1
+moment/e2/st/hrfree/elapsed_linear,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,,season history i.year_utc elapsed_mean_min,runner,D1 D2,1
+moment/e2/st/hrfree/elapsed_spline,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,,season history i.year_utc elapsed_mean_min elapsed_rcs2,runner,D1 D2,1
+moment/e2/st/hrmean/elapsed_linear,steady_sessions,in_e2,,hr_mean,temp_c,st_rcs3,,season history i.year_utc elapsed_mean_min,runner,D1 D2,1
+moment/e2/st/hrmean/elapsed_spline,steady_sessions,in_e2,,hr_mean,temp_c,st_rcs3,,season history i.year_utc elapsed_mean_min elapsed_rcs2,runner,D1 D2,1
+moment/e2/st/n_segments/c4,steady_sessions,in_e2,,n_segments,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+moment/e2/st/record_minutes/c4,steady_sessions,in_e2,,record_minutes,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+moment/e2/st/vo2/elapsed_linear,steady_sessions,in_e2,,vo2,temp_c,st_rcs3,,season history i.year_utc elapsed_mean_min,runner,D1 D2,1
+moment/e2/st/vo2/elapsed_spline,steady_sessions,in_e2,,vo2,temp_c,st_rcs3,,season history i.year_utc elapsed_mean_min elapsed_rcs2,runner,D1 D2,1
+rcs4/e2/st/vo2/c4,steady_sessions,in_e2,,vo2,temp_c,st_rcs4,,season history i.year_utc,runner,D1 D2 D3,1
+recon/garcia_flat/st/rec/c4,steady_sessions,in_e2,rec_garcia_flat,rec_garcia_flat,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/garcia_flat/st/vo2/c4,steady_sessions,in_e2,rec_garcia_flat,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/garcia_trail/st/rec/c4,steady_sessions,in_e2,rec_garcia_trail,rec_garcia_trail,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/garcia_trail/st/vo2/c4,steady_sessions,in_e2,rec_garcia_trail,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/garcia_trail_hrgap/st/rec/c4,steady_sessions,in_e2,rec_garcia_trail_hrgap,rec_garcia_trail_hrgap,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/garcia_trail_hrgap/st/vo2/c4,steady_sessions,in_e2,rec_garcia_trail_hrgap,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/garcia_trail_nodesc/st/rec/c4,steady_sessions,in_e2,rec_garcia_trail_nodesc,rec_garcia_trail_nodesc,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/garcia_trail_nodesc/st/vo2/c4,steady_sessions,in_e2,rec_garcia_trail_nodesc,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/project_flat/st/rec/c4,steady_sessions,in_e2,rec_project_flat,rec_project_flat,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/project_flat/st/vo2/c4,steady_sessions,in_e2,rec_project_flat,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/project_trail/st/rec/c4,steady_sessions,in_e2,rec_project_trail,rec_project_trail,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/project_trail/st/vo2/c4,steady_sessions,in_e2,rec_project_trail,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/project_trail_hrgap/st/rec/c4,steady_sessions,in_e2,rec_project_trail_hrgap,rec_project_trail_hrgap,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/project_trail_hrgap/st/vo2/c4,steady_sessions,in_e2,rec_project_trail_hrgap,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/project_trail_nodesc/st/rec/c4,steady_sessions,in_e2,rec_project_trail_nodesc,rec_project_trail_nodesc,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+recon/project_trail_nodesc/st/vo2/c4,steady_sessions,in_e2,rec_project_trail_nodesc,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+rm/e2/st/hrfix/runner_month,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,speed_steady,history,runner_year_month,D1 D2 speed_rcs1 speed_rcs2,1
+rm/e2/st/hrfix/runner_month_seasonal,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,speed_steady,season history,runner_year_month,D1 D2 speed_rcs1 speed_rcs2,1
+rm/e2/st/hrfree/runner_month,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,,history,runner_year_month,D1 D2,1
+rm/e2/st/hrfree/runner_month_seasonal,steady_sessions,in_e2,,hr_steady,temp_c,st_rcs3,,season history,runner_year_month,D1 D2,1
+rm/e2/st/hrmean/runner_month,steady_sessions,in_e2,,hr_mean,temp_c,st_rcs3,,history,runner_year_month,D1 D2,1
+rm/e2/st/hrmean/runner_month_seasonal,steady_sessions,in_e2,,hr_mean,temp_c,st_rcs3,,season history,runner_year_month,D1 D2,1
+rm/e2/st/vo2/runner_month,steady_sessions,in_e2,,vo2,temp_c,st_rcs3,,history,runner_year_month,D1 D2,1
+rm/e2/st/vo2/runner_month_seasonal,steady_sessions,in_e2,,vo2,temp_c,st_rcs3,,season history,runner_year_month,D1 D2,1
+robust/a3_weather/st/vo2/with,steady_sessions,in_e2 has_wind_rad,,vo2,temp_c,st_rcs3,,season history i.year_utc wind_ms rad_wm2,runner,D1 D2,1
+robust/a3_weather/st/vo2/without,steady_sessions,in_e2 has_wind_rad,,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+robust/dew_point/st/vo2/with,steady_sessions,in_e2 has_dew,,vo2,temp_c,st_rcs3,,season history i.year_utc dew_c,runner,D1 D2,1
+robust/dew_point/st/vo2/without,steady_sessions,in_e2 has_dew,,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+robust/hour_weekday/st/vo2/with,steady_sessions,in_e2,,vo2,temp_c,st_rcs3,,season history i.year_utc i.weekday_local i.start_hour_local,runner,D1 D2,1
+robust/hour_weekday/st/vo2/without,steady_sessions,in_e2,,vo2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+seasonal/e2/none/vo2/c4_without_temperature,steady_sessions,in_e2,,vo2,none,,,season history i.year_utc,runner,season_sin1 season_cos1 season_sin2 season_cos2,1
+selection/cohort/st/has_segment/spline_season_year,cohort_sessions,,,has_segment,temp_c,st_rcs3,,season i.year_utc,runner,D1 D2,100
+selection/cohort/st/in_steady/spline_season_year,cohort_sessions,,,in_steady,temp_c,st_rcs3,,season i.year_utc,runner,D1 D2,100
+selection/cohort_hist/st/has_segment/c4,cohort_sessions,,,has_segment,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,100
+selection/cohort_hist/st/in_steady/c4,cohort_sessions,,,in_steady,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,100
+selection/steady/st/above_band/c4,steady_sessions,,,above_band,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,100
+selection/steady/st/below_band/c4,steady_sessions,,,below_band,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,100
+selection/steady/st/has_estimate/c4,steady_sessions,,,has_estimate,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,100
+variant/s1/st/a1/c4,steady_sessions,in_e2,,vo2_a1,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+variant/s1/st/a2/c4,steady_sessions,in_e2,,vo2_a2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+variant/s1/st/a3/c4,steady_sessions,in_e2,,vo2_a3,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+variant/s1/st/a3x/c4,steady_sessions,in_e2,,vo2_a3x,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+variant/s1/st/b/c4,steady_sessions,in_e2,,vo2_b,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+variant/s1/st/c1/c4,steady_sessions,in_e2,,vo2_c1,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+variant/s1/st/c2/c4,steady_sessions,in_e2,,vo2_c2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+variant/s1/st/d1/c4,steady_sessions,in_e2,,vo2_d1,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+variant/s2/st/a1/c4,steady_sessions,,,vo2_a1_s2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+variant/s2/st/a2/c4,steady_sessions,,,vo2_a2_s2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+variant/s2/st/a3/c4,steady_sessions,,,vo2_a3_s2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1
+variant/s2/st/a3x/c4,steady_sessions,,,vo2_a3x_s2,temp_c,st_rcs3,,season history i.year_utc,runner,D1 D2,1

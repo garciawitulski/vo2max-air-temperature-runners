@@ -1,0 +1,360 @@
+block,item,column,statistic,value,digits,source
+table1,runners,steady,n,669,0,paper_output
+table1,sessions,steady,n,19350,0,paper_output
+table1,sessions_with_daily_maximum,steady,n,18626,0,paper_output
+table1,sessions_per_runner,steady,median,14.0,0,paper_output
+table1,sessions_per_runner,steady,q1,5.0,0,paper_output
+table1,sessions_per_runner,steady,q3,35.0,0,paper_output
+table1,maximum_heart_rate,steady,median,184.0,0,paper_output
+table1,maximum_heart_rate,steady,q1,177.0,0,paper_output
+table1,maximum_heart_rate,steady,q3,192.0,0,paper_output
+table1,session_temperature,steady,median,12.6,1,paper_output
+table1,session_temperature,steady,q1,6.4,1,paper_output
+table1,session_temperature,steady,q3,18.2,1,paper_output
+table1,session_temperature,steady,mean,12.4,1,paper_output
+table1,session_temperature,steady,sd,8.3,1,paper_output
+table1,daily_maximum,steady,median,15.2,1,paper_output
+table1,daily_maximum,steady,q1,8.6,1,paper_output
+table1,daily_maximum,steady,q3,21.0,1,paper_output
+table1,daily_maximum,steady,mean,15.1,1,paper_output
+table1,daily_maximum,steady,sd,8.9,1,paper_output
+table1,segment_speed,steady,median,3.17,2,paper_output
+table1,segment_speed,steady,q1,2.87,2,paper_output
+table1,segment_speed,steady,q3,3.46,2,paper_output
+table1,segment_speed,steady,mean,3.19,2,paper_output
+table1,segment_speed,steady,sd,0.52,2,paper_output
+table1,heart_rate_steady,steady,median,151.5,1,paper_output
+table1,heart_rate_steady,steady,q1,141.3,1,paper_output
+table1,heart_rate_steady,steady,q3,161.6,1,paper_output
+table1,heart_rate_steady,steady,mean,150.9,1,paper_output
+table1,heart_rate_steady,steady,sd,15.8,1,paper_output
+table1,heart_rate_over_maximum,steady,median,0.83,2,paper_output
+table1,heart_rate_over_maximum,steady,q1,0.76,2,paper_output
+table1,heart_rate_over_maximum,steady,q3,0.88,2,paper_output
+table1,recorded_minutes_14_days,steady,median,242.0,0,paper_output
+table1,recorded_minutes_14_days,steady,q1,120.0,0,paper_output
+table1,recorded_minutes_14_days,steady,q3,419.0,0,paper_output
+table1,male,steady,percent,88,0,paper_output
+table1,southern_hemisphere,steady,percent,2.0,1,paper_output
+table1,session_temperature_at_or_above_p90,steady,percent,10.0,1,paper_output
+table1,session_temperature_at_or_above_p95,steady,percent,5.0,1,paper_output
+table1,year_2007_2012,steady,percent,9.3,1,paper_output
+table1,year_2013,steady,percent,19.1,1,paper_output
+table1,year_2014,steady,percent,39.0,1,paper_output
+table1,year_2015,steady,percent,32.6,1,paper_output
+table1,runners,analytical,n,660,0,paper_output
+table1,sessions,analytical,n,18181,0,paper_output
+table1,sessions_with_daily_maximum,analytical,n,17573,0,paper_output
+table1,sessions_per_runner,analytical,median,14.0,0,paper_output
+table1,sessions_per_runner,analytical,q1,5.0,0,paper_output
+table1,sessions_per_runner,analytical,q3,34.0,0,paper_output
+table1,maximum_heart_rate,analytical,median,184.0,0,paper_output
+table1,maximum_heart_rate,analytical,q1,177.0,0,paper_output
+table1,maximum_heart_rate,analytical,q3,192.0,0,paper_output
+table1,session_temperature,analytical,median,12.6,1,paper_output
+table1,session_temperature,analytical,q1,6.3,1,paper_output
+table1,session_temperature,analytical,q3,18.2,1,paper_output
+table1,session_temperature,analytical,mean,12.3,1,paper_output
+table1,session_temperature,analytical,sd,8.4,1,paper_output
+table1,daily_maximum,analytical,median,15.1,1,paper_output
+table1,daily_maximum,analytical,q1,8.6,1,paper_output
+table1,daily_maximum,analytical,q3,21.0,1,paper_output
+table1,daily_maximum,analytical,mean,15.1,1,paper_output
+table1,daily_maximum,analytical,sd,8.9,1,paper_output
+table1,segment_speed,analytical,median,3.16,2,paper_output
+table1,segment_speed,analytical,q1,2.87,2,paper_output
+table1,segment_speed,analytical,q3,3.44,2,paper_output
+table1,segment_speed,analytical,mean,3.18,2,paper_output
+table1,segment_speed,analytical,sd,0.5,2,paper_output
+table1,heart_rate_steady,analytical,median,151.1,1,paper_output
+table1,heart_rate_steady,analytical,q1,141.4,1,paper_output
+table1,heart_rate_steady,analytical,q3,160.5,1,paper_output
+table1,heart_rate_steady,analytical,mean,150.6,1,paper_output
+table1,heart_rate_steady,analytical,sd,14.0,1,paper_output
+table1,heart_rate_over_maximum,analytical,median,0.82,2,paper_output
+table1,heart_rate_over_maximum,analytical,q1,0.76,2,paper_output
+table1,heart_rate_over_maximum,analytical,q3,0.88,2,paper_output
+table1,recorded_minutes_14_days,analytical,median,243.0,0,paper_output
+table1,recorded_minutes_14_days,analytical,q1,121.0,0,paper_output
+table1,recorded_minutes_14_days,analytical,q3,418.0,0,paper_output
+table1,vo2max,analytical,median,59.5,1,paper_output
+table1,vo2max,analytical,q1,52.0,1,paper_output
+table1,vo2max,analytical,q3,68.4,1,paper_output
+table1,vo2max,analytical,mean,61.4,1,paper_output
+table1,vo2max,analytical,sd,13.6,1,paper_output
+table1,vo2max_mets,analytical,median,17.0,1,paper_output
+table1,vo2max_mets,analytical,q1,14.8,1,paper_output
+table1,vo2max_mets,analytical,q3,19.5,1,paper_output
+table1,vo2max_mets,analytical,mean,17.5,1,paper_output
+table1,vo2max_mets,analytical,sd,3.9,1,paper_output
+table1,runner_mean_vo2max,analytical,median,58.7,1,paper_output
+table1,runner_mean_vo2max,analytical,q1,51.4,1,paper_output
+table1,runner_mean_vo2max,analytical,q3,66.1,1,paper_output
+table1,male,analytical,percent,89,0,paper_output
+table1,southern_hemisphere,analytical,percent,2.0,1,paper_output
+table1,session_temperature_at_or_above_p90,analytical,percent,10.0,1,paper_output
+table1,session_temperature_at_or_above_p95,analytical,percent,5.0,1,paper_output
+table1,year_2007_2012,analytical,percent,9.3,1,paper_output
+table1,year_2013,analytical,percent,19.0,1,paper_output
+table1,year_2014,analytical,percent,38.7,1,paper_output
+table1,year_2015,analytical,percent,33.0,1,paper_output
+s1_flow,fitrec_workouts,sessions,n,253020,0,paper_output
+s1_flow,fitrec_workouts,runners,n,1104,0,paper_output
+s1_flow,confirmed_start,sessions,n,115036,0,paper_output
+s1_flow,confirmed_start,runners,n,862,0,paper_output
+s1_flow,with_session_temperature,sessions,n,113067,0,paper_output
+s1_flow,with_session_temperature,runners,n,861,0,paper_output
+s1_flow,eligible_sessions,sessions,n,112797,0,paper_output
+s1_flow,eligible_sessions,runners,n,859,0,paper_output
+s1_flow,broader_cohort,sessions,n,106600,0,paper_output
+s1_flow,broader_cohort,runners,n,820,0,paper_output
+s1_flow,steady_speed,sessions,n,19350,0,paper_output
+s1_flow,steady_speed,runners,n,669,0,paper_output
+s1_flow,steady_speed_daily_maximum,sessions,n,18626,0,paper_output
+s1_flow,steady_speed_daily_maximum,runners,n,661,0,paper_output
+s1_flow,analytical_sample,sessions,n,18181,0,paper_output
+s1_flow,analytical_sample,runners,n,660,0,paper_output
+s1_flow,analytical_sample_daily_maximum,sessions,n,17573,0,paper_output
+hrmax_pool,retained_records,sessions,n,115224,0,paper_output
+hrmax_pool,retained_records,runners,n,865,0,paper_output
+s2_support,st_P90,near_p50,n,485,0,paper_output
+s2_support,st_P90,near_target,n,365,0,paper_output
+s2_support,st_P90,near_both,n,303,0,paper_output
+s2_support,st_P95,near_p50,n,485,0,paper_output
+s2_support,st_P95,near_target,n,284,0,paper_output
+s2_support,st_P95,near_both,n,225,0,paper_output
+s2_support,dm_P90,near_p50,n,453,0,paper_output
+s2_support,dm_P90,near_target,n,303,0,paper_output
+s2_support,dm_P90,near_both,n,225,0,paper_output
+s2_support,dm_P95,near_p50,n,453,0,paper_output
+s2_support,dm_P95,near_target,n,217,0,paper_output
+s2_support,dm_P95,near_both,n,160,0,paper_output
+s2_percentiles,daily_maximum,P1,percentile,-4.6,1,paper_output
+s2_percentiles,daily_maximum,P10,percentile,4.1,1,paper_output
+s2_percentiles,daily_maximum,P50,percentile,15.4,1,paper_output
+s2_percentiles,daily_maximum,P90,percentile,27.6,1,paper_output
+s2_percentiles,daily_maximum,P95,percentile,30.5,1,paper_output
+s2_percentiles,daily_maximum,P99,percentile,34.6,1,paper_output
+s2_knots,session_temperature,knot_P10,percentile,1.7751057942708544,2,configuration
+s2_knots,session_temperature,knot_P50,percentile,12.610009765625023,2,configuration
+s2_knots,session_temperature,knot_P90,percentile,23.21722564697266,2,configuration
+s2_knots,session_temperature,anchor_P50,percentile,12.610009765625023,2,configuration
+s2_knots,session_temperature,anchor_P90,percentile,23.21722564697266,2,configuration
+s2_knots,session_temperature,anchor_P95,percentile,25.92856826782229,2,configuration
+s2_knots,daily_maximum,knot_P10,percentile,4.064111328125023,2,configuration
+s2_knots,daily_maximum,knot_P50,percentile,15.399438476562523,2,configuration
+s2_knots,daily_maximum,knot_P90,percentile,27.64072875976565,2,configuration
+s2_knots,daily_maximum,anchor_P50,percentile,15.399438476562523,2,configuration
+s2_knots,daily_maximum,anchor_P90,percentile,27.64072875976565,2,configuration
+s2_knots,daily_maximum,anchor_P95,percentile,30.50571594238283,2,configuration
+s2_percentiles,session_temperature,P10,percentile,1.8,1,configuration
+s2_percentiles,session_temperature,P50,percentile,12.6,1,configuration
+s2_percentiles,session_temperature,P90,percentile,23.2,1,configuration
+s2_percentiles,session_temperature,P95,percentile,25.9,1,configuration
+s2_percentiles,session_temperature,P1,percentile,-7.6,1,session_records
+s2_percentiles,session_temperature,P99,percentile,30.0,1,session_records
+s15_classes,below_minus_10,sessions,n,92,0,paper_output
+s15_classes,below_minus_10,runners,n,31,0,paper_output
+s15_classes,below_minus_10,mean_difference,mean,-13.0,1,paper_output
+s15_classes,below_minus_10,gap_pct_trimmed_mean,trimmed_mean,1.738,3,paper_output
+s15_classes,below_minus_10,gap_pct_trimmed_mean,ci_low,-0.328,3,paper_output
+s15_classes,below_minus_10,gap_pct_trimmed_mean,ci_high,4.720,3,paper_output
+s15_classes,below_minus_10,gap_pct_median,median,2.364,3,paper_output
+s15_classes,below_minus_10,gap_pct_median,ci_low,0.627,3,paper_output
+s15_classes,below_minus_10,gap_pct_median,ci_high,4.057,3,paper_output
+s15_classes,below_minus_10,gap_ml_trimmed_mean,trimmed_mean,1.024,3,paper_output
+s15_classes,below_minus_10,gap_ml_trimmed_mean,ci_low,-0.187,3,paper_output
+s15_classes,below_minus_10,gap_ml_trimmed_mean,ci_high,2.686,3,paper_output
+s15_classes,minus_10_to_minus_6,sessions,n,762,0,paper_output
+s15_classes,minus_10_to_minus_6,runners,n,181,0,paper_output
+s15_classes,minus_10_to_minus_6,mean_difference,mean,-7.4,1,paper_output
+s15_classes,minus_10_to_minus_6,gap_pct_trimmed_mean,trimmed_mean,0.478,3,paper_output
+s15_classes,minus_10_to_minus_6,gap_pct_trimmed_mean,ci_low,-0.309,3,paper_output
+s15_classes,minus_10_to_minus_6,gap_pct_trimmed_mean,ci_high,1.254,3,paper_output
+s15_classes,minus_10_to_minus_6,gap_pct_median,median,0.615,3,paper_output
+s15_classes,minus_10_to_minus_6,gap_pct_median,ci_low,-0.277,3,paper_output
+s15_classes,minus_10_to_minus_6,gap_pct_median,ci_high,1.185,3,paper_output
+s15_classes,minus_10_to_minus_6,gap_ml_trimmed_mean,trimmed_mean,0.371,3,paper_output
+s15_classes,minus_10_to_minus_6,gap_ml_trimmed_mean,ci_low,-0.111,3,paper_output
+s15_classes,minus_10_to_minus_6,gap_ml_trimmed_mean,ci_high,0.843,3,paper_output
+s15_classes,minus_6_to_minus_2,sessions,n,3609,0,paper_output
+s15_classes,minus_6_to_minus_2,runners,n,377,0,paper_output
+s15_classes,minus_6_to_minus_2,mean_difference,mean,-3.6,1,paper_output
+s15_classes,minus_6_to_minus_2,gap_pct_trimmed_mean,trimmed_mean,0.495,3,paper_output
+s15_classes,minus_6_to_minus_2,gap_pct_trimmed_mean,ci_low,0.027,3,paper_output
+s15_classes,minus_6_to_minus_2,gap_pct_trimmed_mean,ci_high,0.935,3,paper_output
+s15_classes,minus_6_to_minus_2,gap_pct_median,median,0.432,3,paper_output
+s15_classes,minus_6_to_minus_2,gap_pct_median,ci_low,-0.200,3,paper_output
+s15_classes,minus_6_to_minus_2,gap_pct_median,ci_high,0.852,3,paper_output
+s15_classes,minus_6_to_minus_2,gap_ml_trimmed_mean,trimmed_mean,0.296,3,paper_output
+s15_classes,minus_6_to_minus_2,gap_ml_trimmed_mean,ci_low,0.013,3,paper_output
+s15_classes,minus_6_to_minus_2,gap_ml_trimmed_mean,ci_high,0.554,3,paper_output
+s15_classes,minus_2_to_2,sessions,n,7335,0,paper_output
+s15_classes,minus_2_to_2,runners,n,477,0,paper_output
+s15_classes,minus_2_to_2,mean_difference,mean,0.0,1,paper_output
+s15_classes,minus_2_to_2,gap_pct_trimmed_mean,trimmed_mean,0.101,3,paper_output
+s15_classes,minus_2_to_2,gap_pct_trimmed_mean,ci_low,-0.124,3,paper_output
+s15_classes,minus_2_to_2,gap_pct_trimmed_mean,ci_high,0.329,3,paper_output
+s15_classes,minus_2_to_2,gap_pct_median,median,0.000,3,paper_output
+s15_classes,minus_2_to_2,gap_pct_median,ci_low,0.000,3,paper_output
+s15_classes,minus_2_to_2,gap_pct_median,ci_high,0.041,3,paper_output
+s15_classes,minus_2_to_2,gap_ml_trimmed_mean,trimmed_mean,0.059,3,paper_output
+s15_classes,minus_2_to_2,gap_ml_trimmed_mean,ci_low,-0.076,3,paper_output
+s15_classes,minus_2_to_2,gap_ml_trimmed_mean,ci_high,0.199,3,paper_output
+s15_classes,2_to_6,sessions,n,3431,0,paper_output
+s15_classes,2_to_6,runners,n,377,0,paper_output
+s15_classes,2_to_6,mean_difference,mean,3.6,1,paper_output
+s15_classes,2_to_6,gap_pct_trimmed_mean,trimmed_mean,-0.709,3,paper_output
+s15_classes,2_to_6,gap_pct_trimmed_mean,ci_low,-1.181,3,paper_output
+s15_classes,2_to_6,gap_pct_trimmed_mean,ci_high,-0.226,3,paper_output
+s15_classes,2_to_6,gap_pct_median,median,-0.710,3,paper_output
+s15_classes,2_to_6,gap_pct_median,ci_low,-1.237,3,paper_output
+s15_classes,2_to_6,gap_pct_median,ci_high,-0.172,3,paper_output
+s15_classes,2_to_6,gap_ml_trimmed_mean,trimmed_mean,-0.449,3,paper_output
+s15_classes,2_to_6,gap_ml_trimmed_mean,ci_low,-0.731,3,paper_output
+s15_classes,2_to_6,gap_ml_trimmed_mean,ci_high,-0.150,3,paper_output
+s15_classes,6_to_10,sessions,n,762,0,paper_output
+s15_classes,6_to_10,runners,n,180,0,paper_output
+s15_classes,6_to_10,mean_difference,mean,7.5,1,paper_output
+s15_classes,6_to_10,gap_pct_trimmed_mean,trimmed_mean,-1.759,3,paper_output
+s15_classes,6_to_10,gap_pct_trimmed_mean,ci_low,-2.683,3,paper_output
+s15_classes,6_to_10,gap_pct_trimmed_mean,ci_high,-0.880,3,paper_output
+s15_classes,6_to_10,gap_pct_median,median,-2.056,3,paper_output
+s15_classes,6_to_10,gap_pct_median,ci_low,-2.915,3,paper_output
+s15_classes,6_to_10,gap_pct_median,ci_high,-0.727,3,paper_output
+s15_classes,6_to_10,gap_ml_trimmed_mean,trimmed_mean,-1.056,3,paper_output
+s15_classes,6_to_10,gap_ml_trimmed_mean,ci_low,-1.623,3,paper_output
+s15_classes,6_to_10,gap_ml_trimmed_mean,ci_high,-0.526,3,paper_output
+s15_classes,above_10,sessions,n,168,0,paper_output
+s15_classes,above_10,runners,n,56,0,paper_output
+s15_classes,above_10,mean_difference,mean,12.4,1,paper_output
+s15_classes,above_10,gap_pct_trimmed_mean,trimmed_mean,-3.203,3,paper_output
+s15_classes,above_10,gap_pct_trimmed_mean,ci_low,-4.912,3,paper_output
+s15_classes,above_10,gap_pct_trimmed_mean,ci_high,-1.606,3,paper_output
+s15_classes,above_10,gap_pct_median,median,-3.695,3,paper_output
+s15_classes,above_10,gap_pct_median,ci_low,-5.194,3,paper_output
+s15_classes,above_10,gap_pct_median,ci_high,-1.979,3,paper_output
+s15_classes,above_10,gap_ml_trimmed_mean,trimmed_mean,-1.879,3,paper_output
+s15_classes,above_10,gap_ml_trimmed_mean,ci_low,-2.843,3,paper_output
+s15_classes,above_10,gap_ml_trimmed_mean,ci_high,-0.909,3,paper_output
+s15_slopes,runner_slopes_trimmed_mean,sessions,n,16234,0,paper_output
+s15_slopes,runner_slopes_trimmed_mean,runners,n,428,0,paper_output
+s15_slopes,runner_slopes_trimmed_mean,vo2,trimmed_mean,-0.110,3,paper_output
+s15_slopes,runner_slopes_trimmed_mean,vo2,ci_low,-0.159,3,paper_output
+s15_slopes,runner_slopes_trimmed_mean,vo2,ci_high,-0.061,3,paper_output
+s15_slopes,runner_slopes_trimmed_mean,vo2_pct,trimmed_mean,-0.179,3,paper_output
+s15_slopes,runner_slopes_trimmed_mean,vo2_pct,ci_low,-0.261,3,paper_output
+s15_slopes,runner_slopes_trimmed_mean,vo2_pct,ci_high,-0.099,3,paper_output
+s15_slopes,runner_slopes_trimmed_mean,hr_difference,trimmed_mean,0.054,3,paper_output
+s15_slopes,runner_slopes_trimmed_mean,hr_difference,ci_low,0.006,3,paper_output
+s15_slopes,runner_slopes_trimmed_mean,hr_difference,ci_high,0.106,3,paper_output
+s15_slopes,runner_slopes_median,sessions,n,16234,0,paper_output
+s15_slopes,runner_slopes_median,runners,n,428,0,paper_output
+s15_slopes,runner_slopes_median,vo2,median,-0.084,3,paper_output
+s15_slopes,runner_slopes_median,vo2,ci_low,-0.124,3,paper_output
+s15_slopes,runner_slopes_median,vo2,ci_high,-0.046,3,paper_output
+s15_slopes,runner_slopes_median,vo2_pct,median,-0.138,3,paper_output
+s15_slopes,runner_slopes_median,vo2_pct,ci_low,-0.218,3,paper_output
+s15_slopes,runner_slopes_median,vo2_pct,ci_high,-0.078,3,paper_output
+s15_slopes,runner_slopes_median,hr_difference,median,0.048,3,paper_output
+s15_slopes,runner_slopes_median,hr_difference,ci_low,0.016,3,paper_output
+s15_slopes,runner_slopes_median,hr_difference,ci_high,0.094,3,paper_output
+s15_noise,half_difference_trimmed_mean,sessions,n,3151,0,paper_output
+s15_noise,half_difference_trimmed_mean,runners,n,183,0,paper_output
+s15_noise,half_difference_trimmed_mean,vo2,trimmed_mean,0.034,3,paper_output
+s15_noise,half_difference_trimmed_mean,vo2,ci_low,-0.213,3,paper_output
+s15_noise,half_difference_trimmed_mean,vo2,ci_high,0.281,3,paper_output
+s15_noise,half_difference_trimmed_mean,vo2_pct,trimmed_mean,0.061,3,paper_output
+s15_noise,half_difference_trimmed_mean,vo2_pct,ci_low,-0.353,3,paper_output
+s15_noise,half_difference_trimmed_mean,vo2_pct,ci_high,0.478,3,paper_output
+s15_noise,half_difference_trimmed_mean,hr_difference,trimmed_mean,-0.031,3,paper_output
+s15_noise,half_difference_trimmed_mean,hr_difference,ci_low,-0.189,3,paper_output
+s15_noise,half_difference_trimmed_mean,hr_difference,ci_high,0.136,3,paper_output
+s15_noise,half_difference_median,sessions,n,3151,0,paper_output
+s15_noise,half_difference_median,runners,n,183,0,paper_output
+s15_noise,half_difference_median,vo2,median,0.151,3,paper_output
+s15_noise,half_difference_median,vo2,ci_low,-0.181,3,paper_output
+s15_noise,half_difference_median,vo2,ci_high,0.305,3,paper_output
+s15_noise,half_difference_median,vo2_pct,median,0.282,3,paper_output
+s15_noise,half_difference_median,vo2_pct,ci_low,-0.330,3,paper_output
+s15_noise,half_difference_median,vo2_pct,ci_high,0.522,3,paper_output
+s15_noise,half_difference_median,hr_difference,median,-0.030,3,paper_output
+s15_noise,half_difference_median,hr_difference,ci_low,-0.132,3,paper_output
+s15_noise,half_difference_median,hr_difference,ci_high,0.140,3,paper_output
+s15_noise,half_difference_sd_across_runners,sessions,n,3151,0,paper_output
+s15_noise,half_difference_sd_across_runners,runners,n,183,0,paper_output
+s15_noise,half_difference_sd_across_runners,vo2,sd,2.460,3,paper_output
+s15_noise,half_difference_sd_across_runners,vo2_pct,sd,3.525,3,paper_output
+s15_noise,half_difference_sd_across_runners,hr_difference,sd,2.014,3,paper_output
+run_locations,europe,analytical,percent,84.6,1,paper_output
+run_locations,north_america,analytical,percent,9.1,1,paper_output
+run_locations,asia,analytical,percent,4.4,1,paper_output
+run_countries,denmark,europe,class,20.0 or more,,paper_output
+run_countries,denmark,europe,percent,26.7,1,paper_output
+run_countries,poland,europe,class,10.0 to 19.9,,paper_output
+run_countries,poland,europe,percent,14.1,1,paper_output
+run_countries,united_states_of_america,north_america,class,5.0 to 9.9,,paper_output
+run_countries,united_states_of_america,north_america,percent,8.0,1,paper_output
+run_countries,spain,europe,class,5.0 to 9.9,,paper_output
+run_countries,spain,europe,percent,7.6,1,paper_output
+run_countries,united_kingdom,europe,class,2.0 to 4.9,,paper_output
+run_countries,france,europe,class,2.0 to 4.9,,paper_output
+run_countries,russia,europe,class,2.0 to 4.9,,paper_output
+run_countries,czechia,europe,class,2.0 to 4.9,,paper_output
+run_countries,ireland,europe,class,2.0 to 4.9,,paper_output
+run_countries,italy,europe,class,2.0 to 4.9,,paper_output
+run_countries,latvia,europe,class,2.0 to 4.9,,paper_output
+run_countries,norway,europe,class,0.5 to 1.9,,paper_output
+run_countries,sweden,europe,class,0.5 to 1.9,,paper_output
+run_countries,china,asia,class,0.5 to 1.9,,paper_output
+run_countries,hungary,europe,class,0.5 to 1.9,,paper_output
+run_countries,estonia,europe,class,0.5 to 1.9,,paper_output
+run_countries,thailand,asia,class,0.5 to 1.9,,paper_output
+run_countries,slovakia,europe,class,0.5 to 1.9,,paper_output
+run_countries,austria,europe,class,0.5 to 1.9,,paper_output
+run_countries,portugal,europe,class,0.5 to 1.9,,paper_output
+run_countries,germany,europe,class,0.5 to 1.9,,paper_output
+run_countries,lithuania,europe,class,0.5 to 1.9,,paper_output
+run_countries,brazil,south_america,class,0.5 to 1.9,,paper_output
+run_countries,mexico,north_america,class,0.5 to 1.9,,paper_output
+run_countries,south_africa,africa,class,0.5 to 1.9,,paper_output
+run_countries,belgium,europe,class,0.5 to 1.9,,paper_output
+run_countries,greece,europe,class,0.5 to 1.9,,paper_output
+run_countries,netherlands,europe,class,0.5 to 1.9,,paper_output
+run_countries,ukraine,europe,class,0.5 to 1.9,,paper_output
+run_countries,croatia,europe,class,Below 0.5,,paper_output
+run_countries,iceland,europe,class,Below 0.5,,paper_output
+run_countries,singapore,asia,class,Below 0.5,,paper_output
+run_countries,india,asia,class,Below 0.5,,paper_output
+run_countries,turkey,asia,class,Below 0.5,,paper_output
+run_countries,finland,europe,class,Below 0.5,,paper_output
+run_countries,canada,north_america,class,Below 0.5,,paper_output
+run_countries,australia,oceania,class,Below 0.5,,paper_output
+run_countries,united_arab_emirates,asia,class,Below 0.5,,paper_output
+run_countries,namibia,africa,class,Below 0.5,,paper_output
+run_countries,israel,asia,class,Below 0.5,,paper_output
+run_countries,slovenia,europe,class,Below 0.5,,paper_output
+run_countries,bulgaria,europe,class,Below 0.5,,paper_output
+run_countries,kuwait,asia,class,Below 0.5,,paper_output
+run_countries,switzerland,europe,class,Below 0.5,,paper_output
+run_countries,japan,asia,class,Below 0.5,,paper_output
+run_countries,philippines,asia,class,Below 0.5,,paper_output
+run_countries,moldova,europe,class,Below 0.5,,paper_output
+run_countries,oman,asia,class,Below 0.5,,paper_output
+run_countries,indonesia,asia,class,Below 0.5,,paper_output
+run_countries,malta,europe,class,Below 0.5,,paper_output
+run_countries,jamaica,north_america,class,Below 0.5,,paper_output
+run_countries,kenya,africa,class,Below 0.5,,paper_output
+run_countries,new_zealand,oceania,class,Below 0.5,,paper_output
+run_countries,sri_lanka,asia,class,Below 0.5,,paper_output
+run_countries,egypt,africa,class,Below 0.5,,paper_output
+run_countries,south_korea,asia,class,Below 0.5,,paper_output
+run_countries,kosovo,europe,class,Below 0.5,,paper_output
+run_countries,libya,africa,class,Below 0.5,,paper_output
+run_countries,chile,south_america,class,Below 0.5,,paper_output
+run_countries,cyprus,asia,class,Below 0.5,,paper_output
+run_countries,iraq,asia,class,Below 0.5,,paper_output
+run_countries,montenegro,europe,class,Below 0.5,,paper_output
+run_countries,vietnam,asia,class,Below 0.5,,paper_output
+period,calendar_year,analytical,first_year,2007,0,session_records
+period,calendar_year,analytical,last_year,2015,0,session_records
