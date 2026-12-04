@@ -18,7 +18,19 @@ The files contain sums, means, cross-products, counts and other summary statisti
 | `descriptives.csv` | 359 | Descriptive statistics behind Table 1 and Supplementary Tables S1, S2 and S15, the places of the sessions as Supplementary Figure S2 and the Results print them, and the period of the analyzed runs: counts, means, SDs, medians and quartiles, percentiles of the two temperatures, the spline knots, percentages, published estimates with their confidence limits, and the class of each country on the map of Figure S2. `digits` is the number of decimals printed, and is empty for a class. `source` says where each value comes from: `paper_output` (copied at the printed precision from the paper's own output files), `session_records` (computed from the session records: the 1st and 99th percentiles of session temperature, released at one decimal, and the first and last calendar year of the local dates of the sessions of the analytical sample) and `configuration` (the percentiles that define the splines: four percentiles of session temperature at the one decimal of Table S2, and the knots and reference temperatures of the two three-knot splines at full precision, because the numbers of the text that quote the percentiles are formatted from them). The knots of every spline, including the one with four knots, are in [splines.csv](../scripts/spec/splines.csv), from which the scripts rebuild the spline bases. |
 | `curve_bins.csv` | 73 | The number of sessions of the analytical sample in every 2 °C bin of session temperature (37 bins) and of the daily maximum temperature (36 bins), drawn under the curves of Figures 2 and S3. |
 
-With the moments of a model, $\hat\beta = A^{-1}b$ and $V = A^{-1}MA^{-1}$. For two models, $\mathrm{Cov}(\hat\beta_1, \hat\beta_2) = A_1^{-1}CA_2^{-1}$. The [specification guide](../scripts/spec/README.md) explains how the contrasts, the table cells and the numbers of the text are built from these files.
+### Reconstructing the estimates
+
+For the terms reported from each model, the files hold three matrices after the fixed effects and other covariates have been partialled out:
+
+$$
+A = \tilde X^\top\tilde X/n,\qquad b = \tilde X^\top\tilde y/n,\qquad M = f\sum_g s_g s_g^\top/n^2.
+$$
+
+Here $s_g$ is the sum, over the sessions of runner $g$, of the partialled terms times the residual. The small-sample factor is $f = [G/(G-1)][(n-1)/(n-k)]$, where $G$ is the number of runners, $n$ the number of sessions and $k$ the rank of the regressors after the runner effects are removed. Calendar-year indicators in Model 4 are regressors, not absorbed effects. They are partialled out like the other covariates, and those that remain identified count in $k$.
+
+The coefficients and their covariance are $\hat\beta = A^{-1}b$ and $V = A^{-1}MA^{-1}$. They equal the estimates and runner-clustered covariance from the full regression. For two models fitted to the same sessions, the cross moment $C$ gives $\mathrm{Cov}(\hat\beta_1, \hat\beta_2) = A_1^{-1}CA_2^{-1}$; this covariance is used for contrasts such as the paired difference between heart rate measures.
+
+Temperature contrasts weight the spline coefficients by the basis at the target temperature minus the basis at the median. The four-knot model has three spline coefficients. Seasonal amplitude is the highest minus the lowest value of the fitted seasonal function, with a standard error from its gradient. Confidence intervals and p values use the $t$ distribution with $G-1$ degrees of freedom. The [specification guide](../scripts/spec/README.md) gives the contrast formulas and their mapping to tables and text.
 
 ### Models
 
@@ -53,4 +65,4 @@ Numbers that the paper quotes from other studies, the level of the confidence in
 
 ## Sources
 
-The original workout records come from [FitRec](https://cseweb.ucsd.edu/~jmcauley/datasets/fitrec.html) at UC San Diego under the provider's academic-use conditions, and the weather from the Copernicus [ERA5-Land](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land-timeseries) reanalysis.
+The original workout records come from [FitRec](https://cseweb.ucsd.edu/~jmcauley/datasets/fitrec.html) at UC San Diego ([Ni, Muhlstein and McAuley, 2019](https://doi.org/10.1145/3308558.3313643)), under the provider's academic-use conditions, and the weather from the Copernicus [ERA5-Land](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land-timeseries) reanalysis.
